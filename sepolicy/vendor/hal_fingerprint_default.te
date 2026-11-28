@@ -1,2 +1,6 @@
 # Egis ET713 optical sensor (drivers/fingerprint/et7xx-spi.c, /dev/esfp0)
 allow hal_fingerprint_default fp_sensor_device:chr_file rw_file_perms;
+
+# Optical UDFPS reads battery temperature while matching.
+# /sys/class/power_supply/battery is sysfs_batteryinfo (see file_contexts).
+r_dir_file(hal_fingerprint_default, sysfs_batteryinfo)

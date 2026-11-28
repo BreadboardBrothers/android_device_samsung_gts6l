@@ -34,3 +34,11 @@ contains the manifest (`gts6l.xml`) together with build and install instructions
 
 This tree is based on the official LineageOS trees listed in `NOTICE` and on the stock
 Samsung firmware.
+
+## Wi-Fi sibling
+
+SM-T860 (`gts6lwifi`) is a separate product. It inherits this tree's
+audio modules, init script, overlay, SELinux and VINTF, and does not
+inherit the radio blobs. Those now live at the bottom of
+`proprietary-files.txt` so an LTE extract still picks them up after
+they were removed from `sm8150-common`.
