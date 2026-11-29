@@ -174,7 +174,8 @@ vendor/etc/media_profiles_V1_0.xml
 # (gts6lwifi) must not require them: the T860 vendor image has no modem
 # stack. Libraries that both devices link stay in the common list
 # (libqmi, libqmiservices, libconfigdb, libxml, libfloatingfeature,
-# libsecnativefeature, libtime_genoff, libvkmanager_vendor, libidl).
+# libsecnativefeature, libtime_genoff, libvkmanager_vendor, libidl,
+# libdsutils, libqmi_client_qmux).
 vendor/bin/hw/rild
 vendor/bin/irsc_util
 vendor/etc/data/dsi_config.xml
